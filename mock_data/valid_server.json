@@ -1,0 +1,7 @@
+{
+    "Id": "Node-01",
+    "Name": "Wistron-Test-Server",
+    "SystemType": "Physical",
+    "TotalSystemMemoryGiB": 512.0,
+    "PowerState": "On"
+}
