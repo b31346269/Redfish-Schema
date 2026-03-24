@@ -1,0 +1,22 @@
+{
+  "$id": "http://redfish.dmtf.org/schemas/v1/ComputerSystem.json",
+  "type": "object",
+  "title": "ComputerSystem",
+  "properties": {
+    "Id": { "type": "string" },
+    "Name": { "type": "string" },
+    "SystemType": {
+      "type": "string",
+      "enum": ["Physical", "Virtual", "OS"]
+    },
+    "TotalSystemMemoryGiB": {
+      "type": "number",
+      "minimum": 0
+    },
+    "PowerState": {
+      "type": "string",
+      "enum": ["On", "Off"]
+    }
+  },
+  "required": ["Id", "Name", "SystemType"]
+}
